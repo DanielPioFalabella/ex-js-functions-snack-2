@@ -18,8 +18,15 @@ console.log(num)
 
 // ex 3
 const sottrazione = (a, b) => a - b;
-
 const eseguiOperazione = (a, b, operazione) => operazione(a, b)
 console.log(eseguiOperazione(7, 4, sottrazione))
 
 // ex 4
+const creaTimer = () => setTimeout("tempo scaduto", 1000)
+console.log(creaTimer)
+
+// ex 5
+function stampaOgniSecondo (messaggio) {
+    setInterval(messaggio, 1000)
+}
+console.log("è passato un altro secondo")
